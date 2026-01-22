@@ -1,0 +1,4 @@
+# Scripts dependencies
+aiohttp>=3.9.0
+asyncio
+argparse

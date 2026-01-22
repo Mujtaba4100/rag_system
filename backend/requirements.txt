@@ -1,0 +1,34 @@
+# GCS RAG Chatbot Backend (Demo Version - Local Storage)
+
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+pydantic==2.6.1
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy[asyncio]==2.0.25
+asyncpg==0.29.0
+pgvector==0.2.4
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.9
+
+# Local Storage
+aiofiles==23.2.1
+
+# Google Cloud (optional for demo, required for Gemini LLM)
+google-cloud-storage==2.14.0
+google-cloud-aiplatform==1.38.1
+
+# LangChain & Google Vertex AI (Gemini)
+langchain==0.1.6
+langchain-community==0.0.19
+langchain-google-vertexai==0.0.6
+langchain-google-genai==0.0.6
+pypdf==4.0.1
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.26.0

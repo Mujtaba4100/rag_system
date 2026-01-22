@@ -1,0 +1,93 @@
+# GCS RAG Chatbot - .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Google Cloud credentials
+*.json
+!package.json
+!tsconfig.json
+service-account*.json
+credentials*.json
+
+# Backend PDF storage (don't commit uploaded files)
+backend/pdf_storage/**/*.pdf
+!backend/pdf_storage/README.md
+
+# Backend debug/test scripts
+backend/check_db.py
+backend/debug_search.py
+backend/test_search.py
+backend/test_vector.sql
+backend/test_exact_query.sql
+backend/test_param.sql
+
+# Test outputs
+.pytest_cache/
+.coverage
+htmlcov/
+load_test_results.json
+
+# Sample PDFs (don't commit actual files)
+sample_pdfs/*.pdf
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
